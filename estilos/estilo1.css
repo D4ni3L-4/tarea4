@@ -1,0 +1,46 @@
+body{
+    background-color: aquamarine;
+    margin: 0px;
+}
+
+.contenedor{
+    background-color: brown;
+    display: grid;
+    padding: 5px;
+    grid-gap: 5px;
+    grid-template-rows: 2fr 2fr 6fr 1fr;
+    grid-template-columns: 2fr 2fr 2fr;
+    grid-template-areas: "tit  tit  tit"
+                         "menu menu menu"
+                         "car1 car2 carr"
+                         "car1 car2 carr"
+                         "car1 car2 carr"
+                         "pie  pie  pie";
+}
+.tit{
+    background-color: cornflowerblue;
+    grid-area: tit;
+}
+.menu{
+    background-color: azure;
+    grid-area: menu;
+}
+.car1{
+    background-color: azure;
+    grid-area: car1;
+    padding: 5px;
+    
+}
+.car2{
+    background-color: azure;
+    grid-area: car2;
+}
+.carr{
+    background-color: azure;
+    grid-area: carr;
+}
+.pie{
+    background-color: azure;
+    grid-area: pie;
+}
+
